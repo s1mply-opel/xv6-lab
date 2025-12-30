@@ -199,6 +199,7 @@ UPROGS=\
 	$U/_primes\
 	$U/_find\
 	$U/_sandbox\
+	$U/_xargs\
 
 
 
