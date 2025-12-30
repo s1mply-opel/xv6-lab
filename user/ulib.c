@@ -25,6 +25,17 @@ strcpy(char *s, const char *t)
   return os;
 }
 
+char*
+strcat(char *dest, const char *src)
+{
+  char* s = dest;
+  char* os = dest + strlen(dest);
+  
+  while ((*os++ = *src++) != 0);
+
+  return s;
+}
+
 int
 strcmp(const char *p, const char *q)
 {
