@@ -1,0 +1,7 @@
+1. usertrap()
+2. 0x7 | the value represents the syscall number.
+3. SPP bit is 0, therefore it comes from a user mode?
+4. panic at 0x80001c1e | stored in register a3
+5. 0xd implies load page fault. this is because address 0x0 is unused.
+6. kerneltrap() | don't know.
+
